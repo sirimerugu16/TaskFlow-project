@@ -139,13 +139,16 @@ Keep both terminals running while using the application.
 
 Screenshots of the following features can be added here:
 
-- TaskFlow dashboard.
-- Adding and managing tasks.
-- Search and filter functionality.
-- Settings and profile management.
-- Dark mode.
+## Screenshots
 
-A short demonstration video can also be added when available.
+### Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### My Tasks
+![TaskFlow My Tasks](screenshots/my-tasks.png)
+
+### Settings
+![TaskFlow Settings](screenshots/settings.png)
 
 ## 8. AI Development Experience
 
